@@ -1,5 +1,7 @@
 # 🪙 Expense Tracker (v1.5.0)
 
+Built by [Priyanshu Mandal](https://areyypriyanshu.runs-on.dev), QA tester and developer in Mumbai.
+
 A modern, minimalist, and intelligent expense-tracking application built for Android using Kotlin and Jetpack Compose. Designed with a focus on calm, scannable aesthetics and offline-first automation, the app streamlines expense management using smart features like SMS transaction syncing, budgets, recurring expenses, and analytics.
 
 ---
